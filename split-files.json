@@ -1,0 +1,27 @@
+{
+  "Build/MiniMotorways-Port.wasm.unityweb": {
+    "parts": 2,
+    "size": 22995359,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/Sounds/24000/core.bytes": {
+    "parts": 2,
+    "size": 23265637,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/Sounds/44100/core.bytes": {
+    "parts": 2,
+    "size": 39274057,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/Sounds/48000/core.bytes": {
+    "parts": 3,
+    "size": 42125437,
+    "type": "application/octet-stream"
+  },
+  "StreamingAssets/AssetBundles/core": {
+    "parts": 2,
+    "size": 20091685,
+    "type": "application/octet-stream"
+  }
+}

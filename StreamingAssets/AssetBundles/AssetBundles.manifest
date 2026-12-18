@@ -1,0 +1,109 @@
+ManifestFileVersion: 0
+CRC: 324646343
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: core
+      Dependencies: {}
+    Info_1:
+      Name: beijing
+      Dependencies: {}
+    Info_2:
+      Name: daressalaam
+      Dependencies: {}
+    Info_3:
+      Name: tutorial
+      Dependencies: {}
+    Info_4:
+      Name: busan
+      Dependencies: {}
+    Info_5:
+      Name: capetown
+      Dependencies: {}
+    Info_6:
+      Name: hongkong
+      Dependencies: {}
+    Info_7:
+      Name: dubai
+      Dependencies: {}
+    Info_8:
+      Name: newyorkcity
+      Dependencies: {}
+    Info_9:
+      Name: rome
+      Dependencies: {}
+    Info_10:
+      Name: cairns
+      Dependencies: {}
+    Info_11:
+      Name: tokyo
+      Dependencies: {}
+    Info_12:
+      Name: zurich
+      Dependencies: {}
+    Info_13:
+      Name: test
+      Dependencies: {}
+    Info_14:
+      Name: warsaw
+      Dependencies: {}
+    Info_15:
+      Name: reykjavik
+      Dependencies: {}
+    Info_16:
+      Name: demo
+      Dependencies: {}
+    Info_17:
+      Name: vancouver
+      Dependencies: {}
+    Info_18:
+      Name: dublin
+      Dependencies: {}
+    Info_19:
+      Name: wellington
+      Dependencies: {}
+    Info_20:
+      Name: riodejaneiro
+      Dependencies: {}
+    Info_21:
+      Name: osaka
+      Dependencies: {}
+    Info_22:
+      Name: losangeles
+      Dependencies: {}
+    Info_23:
+      Name: mumbai
+      Dependencies: {}
+    Info_24:
+      Name: singapore
+      Dependencies: {}
+    Info_25:
+      Name: lisbon
+      Dependencies: {}
+    Info_26:
+      Name: chiangmai
+      Dependencies: {}
+    Info_27:
+      Name: london
+      Dependencies: {}
+    Info_28:
+      Name: moscow
+      Dependencies: {}
+    Info_29:
+      Name: manila
+      Dependencies: {}
+    Info_30:
+      Name: mexicocity
+      Dependencies: {}
+    Info_31:
+      Name: testlevel
+      Dependencies: {}
+    Info_32:
+      Name: copenhagen
+      Dependencies: {}
+    Info_33:
+      Name: istanbul
+      Dependencies: {}
+    Info_34:
+      Name: munich
+      Dependencies: {}

@@ -1,0 +1,40 @@
+{
+"files": [
+{
+"path": "SoakTestJournals/Beijing.bytes",
+"size": 4938
+},
+{
+"path": "SoakTestJournals/DarEsSalaam.bytes",
+"size": 5478
+},
+{
+"path": "SoakTestJournals/LosAngeles.bytes",
+"size": 2611
+},
+{
+"path": "SoakTestJournals/Moscow.bytes",
+"size": 4371
+},
+{
+"path": "SoakTestJournals/Munich.bytes",
+"size": 5593
+},
+{
+"path": "SoakTestJournals/Tokyo.bytes",
+"size": 4970
+},
+{
+"path": "SoakTestJournals/Zurich.bytes",
+"size": 4655
+},
+{
+"path": "port-fs-index.json",
+"size": 532
+},
+{
+"path": "ripkit_preload.txt",
+"size": 2616
+}
+]
+}
